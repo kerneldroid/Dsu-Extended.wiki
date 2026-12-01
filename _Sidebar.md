@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Privilege modes](Privilege-Modes)
+- [Installing a GSI](Installing-a-GSI)
+- [Compatibility check & inspector](Compatibility-Check-and-Inspector)
+- [Partition manager & boot safety](Partition-Manager-and-Boot-Safety)
+- [Logs & troubleshooting](Logs-and-Troubleshooting)
